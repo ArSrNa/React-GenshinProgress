@@ -13,6 +13,11 @@ $:
       runner:
         cpus: 16
       stages:
+        - name: 安装vue插件
+          script:
+            - code-server --install-extension vue.volar
+            - code-server --install-extension nicholashsiang.vscode-vue3-snippets
+
         - name: 安装依赖
           script:
             - pnpm i -g typescript

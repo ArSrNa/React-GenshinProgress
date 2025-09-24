@@ -1,0 +1,31 @@
+.footer {
+    color: gray;
+    text-align: center;
+}
+
+.timecode-input-container {
+    display: flex;
+    gap: 15px;
+
+    >span {
+        font-size: 20px;
+    }
+}
+
+.status-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.timecode {
+    font-family: 'digit' !important;
+    font-size: 5rem;
+}
+
+@font-face {
+    font-family: 'digit';
+    src: url("./PUTHIAfont.ttf");
+}
