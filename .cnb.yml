@@ -15,8 +15,8 @@ $:
       stages:
         - name: 安装依赖
           script:
-            - pnpm i
             - pnpm i -g typescript
+            - pnpm i
   push:
     - stages:
         - name: sync to github

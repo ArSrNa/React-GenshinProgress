@@ -1,0 +1,48 @@
+{
+    "name": "smpte-generator",
+    "description": "前端SMPTE时间码生成器",
+    "version": "1.0.0",
+    "main": "dist/index.js",
+    "publisher": "Ar-Sr-Na",
+    "repository": {
+        "type": "git",
+        "url": "https://cnb.cool/arsrna/os/smpte-generator"
+    },
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "lint": "eslint .",
+        "preview": "vite preview"
+    },
+    "keywords": [
+        "SMPTE",
+        "LTC",
+        "timecode",
+        "film",
+        "video"
+    ],
+    "author": {
+        "email": "root@arsrna.cn",
+        "name": "Ar-Sr-Na",
+        "url": "https://www.arsrna.cn"
+    },
+    "license": "GPL-3.0-only",
+    "dependencies": {},
+    "devDependencies": {
+        "react": "^19.1.1",
+        "react-dom": "^19.1.1",
+        "@eslint/js": "^9.36.0",
+        "@types/react": "^19.1.13",
+        "@types/react-dom": "^19.1.9",
+        "@vitejs/plugin-react-swc": "^4.1.0",
+        "eslint": "^9.36.0",
+        "eslint-plugin-react-hooks": "^5.2.0",
+        "eslint-plugin-react-refresh": "^0.4.20",
+        "globals": "^16.4.0",
+        "tdesign-react": "^1.15.1",
+        "typescript": "~5.8.3",
+        "typescript-eslint": "^8.44.0",
+        "vite": "^7.1.7"
+    }
+}
